@@ -1,0 +1,17 @@
+[
+    {
+        "f_name": "Aarav",
+        "l_name": "Sharma",
+        "e_mail": "aarav.sharma@example.com"
+    },
+    {
+        "f_name": "Priya",
+        "l_name": "Patel",
+        "e_mail": "priya.patel@example.com"
+    },
+    {
+        "f_name": "Rohan",
+        "l_name": "Verma",
+        "e_mail": "rohan.verma@example.com"
+    }
+]

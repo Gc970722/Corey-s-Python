@@ -1,0 +1,4 @@
+python -m venv project1_env
+source project1_env/Scripts/activate
+deactivate
+rm -rf project1_env
